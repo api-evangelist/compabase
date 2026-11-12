@@ -66,23 +66,39 @@
 
 Compabase provides smart data on Polish companies, offering current financial and registry information sourced from public Polish registries. Users can verify business partners, mitigate risk, and discover trusted partners through searchable company databases filtered by revenue, location, industry, and more. The platform includes AI assistance, detailed company profiles, industry insights, and tools for due diligence, prospecting, market monitoring, and data automation.
 
-**Areas:** Company · Data · Polish · Business
+**Areas:** Company · Data · Polish · Business · Finance · Risk · AI
 
 ## Compabase on APIs.io
 
 Everything profiled for Compabase is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/compabase/](https://apis.io/providers/compabase/)** — or go straight to one of the APIs or properties below.
 
-### APIs (5)
+### APIs (9)
 
 - [Compabase Companies API](https://apis.io/apis/compabase/compabase-companies-api/) — The Companies API from Compabase — 14 operation(s) for companies.
 - [Compabase Health API](https://apis.io/apis/compabase/compabase-health-api/) — The Health API from Compabase — 1 operation(s) for health.
 - [Compabase Persons API](https://apis.io/apis/compabase/compabase-persons-api/) — The Persons API from Compabase — 2 operation(s) for persons.
 - [Compabase Usage API](https://apis.io/apis/compabase/compabase-usage-api/) — The Usage API from Compabase — 1 operation(s) for usage.
 - [Compabase Watchlist API](https://apis.io/apis/compabase/compabase-watchlist-api/) — The Watchlist API from Compabase — 2 operation(s) for watchlist.
+- [Compabase Financials API](https://apis.io/apis/compabase/compabase-financials-api/) — Financial statements, original filings and financial statistics of one company.
+- [Compabase News API](https://apis.io/apis/compabase/compabase-news-api/) — The News API from Compabase — 2 operation(s) for news.
+- [Compabase Registers API](https://apis.io/apis/compabase/compabase-registers-api/) — Public-register data of one company (CRBR, MSiG, KRZ, URE, BDO, SUDOP, KNF, FE, FTS, BZP/TED, NFZ contracts and waiting lists, sanctions and PEP lists,…
+- [Compabase Tenders API](https://apis.io/apis/compabase/compabase-tenders-api/) — The Tenders API from Compabase — 2 operation(s) for tenders.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Compabase Webhooks](https://apis.io/asyncapis/compabase/compabase-webhooks/)
+
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [compabase-mcp.yml](https://apis.io/servers/compabase/compabase-mcp-yml/)
 
 #### Agentic access (1)
 
@@ -126,11 +142,18 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Compabase Domain Security](https://apis.io/security/compabase/compabase-domain-security/)
 - [Compabase Vulnerability Disclosure](https://apis.io/security/compabase/compabase-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Compabase Plans Pricing](https://apis.io/plans/compabase/compabase-plans-pricing/)
+- [Compabase Price Estimates](https://apis.io/plans/compabase/compabase-price-estimates/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Compabase Finops](https://apis.io/finops/compabase/compabase-finops/)
 
 ## Where to find this API
 
